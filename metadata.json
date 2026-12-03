@@ -1,0 +1,8 @@
+{
+  "name": "A Trip to the Zoo: The Animal Kingdom",
+  "description": "An interactive 3D-cartoon English learning adventure for 6th grade students covering zoo vocabulary, animal classification, past-tense recount reading, and educational games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
